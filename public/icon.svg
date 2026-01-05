@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <!-- Dark background -->
+  <rect width="400" height="400" fill="#0a0a0a"/>
+  
+  <!-- Base flames -->
+  <g opacity="0.9">
+    <ellipse cx="200" cy="350" rx="60" ry="30" fill="#ff6b00" opacity="0.6"/>
+    <ellipse cx="200" cy="340" rx="50" ry="25" fill="#ff8c00" opacity="0.7"/>
+    <ellipse cx="200" cy="330" rx="40" ry="20" fill="#ffaa00" opacity="0.8"/>
+  </g>
+  
+  <!-- Figure silhouette -->
+  <rect x="170" y="200" width="60" height="150" fill="#1a1a1a" opacity="0.9"/>
+  
+  <!-- Glowing head/orb -->
+  <circle cx="200" cy="180" r="25" fill="#ff6b00" opacity="0.9">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="200" cy="180" r="18" fill="#ffaa00" opacity="0.8">
+    <animate attributeName="opacity" values="0.6;0.9;0.6" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="200" cy="180" r="12" fill="#ffd700"/>
+  
+  <!-- Crown structure -->
+  <path d="M200 150 L190 140 L195 130 L200 140 L205 130 L210 140 L200 150 Z" fill="#2a2a2a" opacity="0.8"/>
+  <path d="M185 145 L195 135 L200 145 L205 135 L215 145" stroke="#3a3a3a" stroke-width="2" fill="none"/>
+  
+  <!-- Left wing flames -->
+  <g>
+    <path d="M120 200 Q100 180 90 200 Q100 220 120 200" fill="#ff6b00" opacity="0.8"/>
+    <path d="M110 210 Q95 195 85 210 Q95 225 110 210" fill="#ff8c00" opacity="0.7"/>
+    <path d="M100 220 Q90 210 80 220 Q90 230 100 220" fill="#ffaa00" opacity="0.6"/>
+    <path d="M130 190 Q115 175 105 190 Q115 205 130 190" fill="#ff6b00" opacity="0.7"/>
+    <path d="M140 180 Q125 165 115 180 Q125 195 140 180" fill="#ff8c00" opacity="0.6"/>
+    <path d="M150 170 Q135 155 125 170 Q135 185 150 170" fill="#ffaa00" opacity="0.5"/>
+  </g>
+  
+  <!-- Right wing flames -->
+  <g>
+    <path d="M280 200 Q300 180 310 200 Q300 220 280 200" fill="#ff6b00" opacity="0.8"/>
+    <path d="M290 210 Q305 195 315 210 Q305 225 290 210" fill="#ff8c00" opacity="0.7"/>
+    <path d="M300 220 Q310 210 320 220 Q310 230 300 220" fill="#ffaa00" opacity="0.6"/>
+    <path d="M270 190 Q285 175 295 190 Q285 205 270 190" fill="#ff6b00" opacity="0.7"/>
+    <path d="M260 180 Q275 165 285 180 Q275 195 260 180" fill="#ff8c00" opacity="0.6"/>
+    <path d="M250 170 Q265 155 275 170 Q265 185 250 170" fill="#ffaa00" opacity="0.5"/>
+  </g>
+  
+  <!-- Embers and particles -->
+  <circle cx="100" cy="160" r="2" fill="#ffd700" opacity="0.8">
+    <animate attributeName="cy" values="160;140" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="300" cy="160" r="2" fill="#ffd700" opacity="0.8">
+    <animate attributeName="cy" values="160;140" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="180" cy="320" r="1.5" fill="#ffaa00" opacity="0.7">
+    <animate attributeName="cy" values="320;300" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="220" cy="320" r="1.5" fill="#ffaa00" opacity="0.7">
+    <animate attributeName="cy" values="320;300" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>
+
